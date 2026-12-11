@@ -5,6 +5,14 @@
 [![npm](https://img.shields.io/npm/v/@klconsultancy/opencode-copilot-auto)](https://www.npmjs.com/package/@klconsultancy/opencode-copilot-auto)
 [![License: MIT](https://img.shields.io/github/license/klconsultancy/opencode-copilot-auto)](LICENSE)
 
+> [!IMPORTANT]
+> **This project is archived.** opencode 2.5.0 and later has Copilot Auto with tier
+> variants built in ([anomalyco/opencode#63093](https://github.com/anomalyco/opencode/pull/63093)).
+> Remove the plugin from your config and use `github-copilot/auto`, or
+> `github-copilot/auto#balance` for a tier. The built-in `auto` sends no tier by
+> default, and `auto-balance`, `auto-efficiency` and `auto-intelligence` no longer
+> exist. opencode 1 users can stay on version 1.0.2, which gets no further updates.
+
 GitHub Copilot's **Auto** model for [opencode](https://opencode.ai), working the way
 it does in VS Code and Copilot CLI: each conversation is routed through Copilot's
 `POST /auto` router, on the tier you pick, and billed through an Auto session (with
